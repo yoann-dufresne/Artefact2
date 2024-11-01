@@ -156,6 +156,7 @@ class Gateway(Thread):
         registration_message = f"register game server {mac}"
         print(f"Sending registration message: {registration_message}")
         self.sock.sendall(registration_message.encode())
+
         time.sleep(.5)
     
 
