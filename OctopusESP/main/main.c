@@ -15,8 +15,14 @@
 #include <freertos/FreeRTOS.h>
 #include <freertos/event_groups.h>
 
-#define WIFI_SSID "artefact"
-#define WIFI_PASS "tcafetra"
+// Identifiants Wi-Fi : wifi_secrets.h, a cote de ce fichier, propre a chaque PC et
+// jamais publie (ignore par git et par la synchronisation). S'il manque, les valeurs
+// generiques de wifi_secrets.example.h : copier ce modele en wifi_secrets.h et le remplir.
+#if __has_include("wifi_secrets.h")
+#include "wifi_secrets.h"
+#else
+#include "wifi_secrets.example.h"
+#endif
 #define PORT 8080
 static const char *TAG = "octopus";
 
