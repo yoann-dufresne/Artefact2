@@ -2,3 +2,6 @@
 **/build/
 **/skdconfig*
 game_log/
+
+# Identifiants Wi-Fi reels (modele : wifi_secrets.example.h)
+wifi_secrets.h
